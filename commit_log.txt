@@ -1,0 +1,1 @@
+- Commit 2 (Core LLM Integration): Integrate the open-source LLM via HuggingFace/PyTorch. Write the core query-handling service that accepts user prompts and formats them for the model.
