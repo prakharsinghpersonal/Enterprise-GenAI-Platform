@@ -1,3 +1,4 @@
 - Commit 2 (Core LLM Integration): Integrate the open-source LLM via HuggingFace/PyTorch. Write the core query-handling service that accepts user prompts and formats them for the model.
 - Commit 3 (Performance Optimization): Implement deep learning deployment optimizations (e.g., model quantization, torch.compile, or KV caching) to target the <200ms inference latency.
 - Commit 4 (Analytics Pipeline): Build the analytics wrapper that extracts entities or summarizes the unstructured data batches and logs the latency metrics per inference request.
+- Commit 5 (Deployment & Polish): Dockerize the application. Add logging infrastructure and document the architecture and latency optimization techniques in the README.md.
